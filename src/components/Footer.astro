@@ -24,6 +24,8 @@ const { footer, ui } = content;
 
 /** Fase 12 · decisión D: la política enlazada desde el footer, como pide el propio documento. */
 const privacyHref = withBase(locale === 'en' ? '/en/privacy/' : '/privacidad/');
+/** Los términos y condiciones, junto a la privacidad. */
+const termsHref = withBase(locale === 'en' ? '/en/terms/' : '/terminos/');
 
 const logo = logoRaw
   .replace(/\s(width|height)="[^"]*"/g, '')
@@ -47,12 +49,20 @@ const logo = logoRaw
       class="flex flex-col gap-1 border-t border-border pt-4 md:flex-row md:items-center md:justify-between"
     >
       <p>{footer.rights}</p>
-      <a
-        href={privacyHref}
-        class="flex min-h-[2.75rem] items-center underline-offset-4 transition-colors duration-base ease-standard hover:text-blue-700 hover:underline"
-      >
-        {ui.privacyLink}
-      </a>
+      <div class="flex flex-wrap items-center gap-x-6">
+        <a
+          href={termsHref}
+          class="flex min-h-[2.75rem] items-center underline-offset-4 transition-colors duration-base ease-standard hover:text-blue-700 hover:underline"
+        >
+          {ui.termsLink}
+        </a>
+        <a
+          href={privacyHref}
+          class="flex min-h-[2.75rem] items-center underline-offset-4 transition-colors duration-base ease-standard hover:text-blue-700 hover:underline"
+        >
+          {ui.privacyLink}
+        </a>
+      </div>
     </div>
   </div>
 </footer>

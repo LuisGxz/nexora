@@ -302,6 +302,7 @@ export const siteEs: SiteContent = {
     breadcrumbHome: 'Inicio',
     breadcrumbsLabel: 'Ubicación en el sitio',
     privacyLink: 'Privacidad',
+    termsLink: 'Términos y condiciones',
     stickyWhatsappLabel: 'Escribir a Nexora por WhatsApp',
   },
 
@@ -513,7 +514,7 @@ export const siteEs: SiteContent = {
     metaDescription:
       'Política de privacidad de Nexora Software: qué datos se recogen en este sitio, para qué se usan y cómo ejercer los derechos sobre ellos.',
     heading: 'Política de privacidad',
-    updated: 'Última actualización: 17 de agosto de 2026',
+    updated: 'Última actualización: 29 de diciembre de 2026',
     sections: [
       {
         heading: 'Quiénes somos',
@@ -543,6 +544,20 @@ export const siteEs: SiteContent = {
         ],
       },
       {
+        heading: 'Conversaciones por WhatsApp',
+        body: [
+          'Las conversaciones por WhatsApp pueden ser atendidas por un asistente automatizado que utiliza inteligencia artificial, con supervisión de nuestro equipo. El asistente se identifica como tal y en cualquier momento se puede pedir la atención de una persona.',
+          'De esas conversaciones se guardan el número de WhatsApp, el nombre del perfil, los mensajes y un resumen de lo solicitado, con el único fin de responder y preparar la propuesta. Para generar las respuestas, el texto de los mensajes se procesa con Anthropic, proveedor de inteligencia artificial con sede en Estados Unidos, que lo recibe únicamente para ese fin.',
+          'El texto de los mensajes se elimina 180 días después de cerrada la conversación. Cuando la conversación no termina en un proyecto, los datos de contacto y el resumen se eliminan a los 12 meses del último mensaje. Para dejar de recibir mensajes basta con escribir BAJA en el chat.',
+        ],
+      },
+      {
+        heading: 'Información de los proyectos',
+        body: [
+          'La información que un cliente entrega para su proyecto (listas de clientes, archivos, bases de datos) se trata por encargo de ese cliente, únicamente para el proyecto, con acceso restringido y en reserva. Al terminar se devuelve y se eliminan las copias, como establecen los términos y condiciones.',
+        ],
+      },
+      {
         heading: 'Derechos del usuario',
         body: [
           'El usuario puede solicitar acceso, corrección o eliminación de los datos enviados escribiendo a hola@nexoradevs.com. Respondemos dentro de los plazos que establece la Ley Orgánica de Protección de Datos Personales del Ecuador.',
@@ -550,6 +565,92 @@ export const siteEs: SiteContent = {
       },
     ],
     contactLine: 'Para consultas sobre esta política, escriba a hola@nexoradevs.com.',
+  },
+
+  // ── Términos y condiciones: las reglas comerciales que acompañan a toda propuesta ──
+  terms: {
+    metaTitle: 'Términos y condiciones | Nexora',
+    metaDescription:
+      'Términos y condiciones de Nexora Software: propuesta, pagos, cambios, garantía, cancelación, propiedad del proyecto y tratamiento de la información entregada.',
+    heading: 'Términos y condiciones',
+    updated: 'Última actualización: 29 de diciembre de 2026',
+    sections: [
+      {
+        heading: 'Alcance de estos términos',
+        body: [
+          'Estos términos se aplican a los servicios de desarrollo de software que presta Nexora Software, estudio con base en Guayaquil, Ecuador. Se adjuntan a toda propuesta y, junto con ella, forman el acuerdo con el cliente. Los datos de facturación de Nexora constan en la propuesta y en la factura electrónica.',
+        ],
+      },
+      {
+        heading: 'Propuesta y formalización',
+        body: [
+          'Todo proyecto inicia con una propuesta por escrito que detalla el alcance, los entregables, las etapas, la fecha de entrega, el valor y la forma de pago. La aceptación escrita de la propuesta y el pago del anticipo constituyen el acuerdo.',
+          'Se firma además un contrato de prestación de servicios según el tamaño del proyecto, cuando el sistema maneja datos personales de los clientes del cliente o cuando existe un pago mensual.',
+        ],
+      },
+      {
+        heading: 'Valores y pagos',
+        body: [
+          'Los valores de la propuesta incluyen el IVA y se respaldan con factura electrónica. Se paga el 50 % como anticipo para iniciar y el 50 % antes de la publicación. El proyecto inicia y se publica con el pago correspondiente.',
+          'El hospedaje, el dominio, el correo, las pasarelas de pago y cualquier otro servicio de terceros se cotizan aparte.',
+        ],
+      },
+      {
+        heading: 'Plazos y pruebas',
+        body: [
+          'La fecha de entrega consta en la propuesta e incluye una etapa propia de pruebas. El plazo corre desde que se reciben el anticipo y todo el material necesario. Cada día de retraso en la entrega de material o en la aprobación de un avance mueve la fecha de entrega en un día.',
+        ],
+      },
+      {
+        heading: 'Cambios',
+        body: [
+          'El desarrollo incluye dos rondas de cambios sobre el alcance aprobado. Lo que esté fuera de ese alcance se cotiza aparte y se realiza únicamente con aprobación escrita.',
+        ],
+      },
+      {
+        heading: 'Garantía',
+        body: [
+          'Durante los 30 días siguientes a la publicación se corrigen sin costo los errores de lo entregado.',
+          'La garantía cubre lo entregado según la propuesta. Quedan fuera las funciones nuevas, las fallas de servicios de terceros (hospedaje, pasarelas de pago, proveedores externos), los cambios realizados por el cliente o por otra persona y el contenido entregado por el cliente.',
+        ],
+      },
+      {
+        heading: 'Anticipo, cancelación y reembolso',
+        body: [
+          'El anticipo reserva el tiempo de trabajo; una vez iniciado el proyecto, se aplica al trabajo realizado y deja de ser reembolsable. Si el cliente cancela, recibe lo desarrollado hasta la última etapa cumplida y pagada.',
+          'Si Nexora no puede cumplir lo acordado, devuelve el valor de lo no trabajado.',
+          'Tras 15 días sin respuesta del cliente el proyecto queda en pausa. Tras 60 días sin respuesta se da por terminado y el anticipo se aplica al trabajo realizado.',
+        ],
+      },
+      {
+        heading: 'Propiedad del proyecto',
+        body: [
+          'Con el pago final, el código del proyecto, el dominio y los accesos quedan a nombre del cliente.',
+          'Nexora conserva el derecho de reutilizar los componentes genéricos que no son propios del proyecto del cliente y de mostrar el proyecto en su portafolio, salvo pedido contrario por escrito.',
+        ],
+      },
+      {
+        heading: 'Información y datos que entrega el cliente',
+        body: [
+          'La información que el cliente entrega para el proyecto (listas de clientes, archivos, bases de datos, accesos) sigue siendo del cliente. Nexora la usa únicamente para ese proyecto, la recibe por un medio electrónico acordado, la guarda con acceso restringido y la mantiene en reserva.',
+          'Esa información se entrega únicamente a los proveedores necesarios para el proyecto, que se indican al cliente. Al terminar el proyecto se devuelve al cliente y se eliminan las copias, salvo lo que la ley obligue a conservar.',
+          'El tratamiento de datos personales se rige por la política de privacidad de este sitio y por la Ley Orgánica de Protección de Datos Personales del Ecuador.',
+        ],
+      },
+      {
+        heading: 'Mantenimiento',
+        body: [
+          'Los ajustes del primer mes están incluidos en la garantía. Después, el mantenimiento es un acuerdo mensual aparte, que detalla por escrito lo que incluye, se renueva cada mes y puede terminarse con 15 días de aviso.',
+        ],
+      },
+      {
+        heading: 'Ley aplicable',
+        body: [
+          'Estos términos se rigen por las leyes de la República del Ecuador. Las diferencias se resuelven primero por acuerdo directo entre las partes.',
+        ],
+      },
+    ],
+    contactLine: 'Para consultas sobre estos términos, escriba a hola@nexoradevs.com.',
   },
 
   // ── Fase 12 · B1 · La 404 propia: con marca y salida, no un callejón ──────────

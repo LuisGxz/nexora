@@ -40,6 +40,7 @@ export const GET: APIRoute = ({ site }) => {
 - Inicio (ES): ${abs('/')}
 - Home (EN): ${abs('/en/')}
 - Privacidad: ${abs('/privacidad/')}
+- Términos y condiciones: ${abs('/terminos/')}
 
 ## Contacto
 
