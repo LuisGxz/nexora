@@ -40,6 +40,7 @@ export const GET: APIRoute = ({ site }) => {
   const pairs: BilingualEntry[] = [
     { es: '/', en: '/en/' },
     { es: '/privacidad/', en: '/en/privacy/' },
+    { es: '/terminos/', en: '/en/terms/' },
     ...getContent('es').servicePages.map((page) => ({
       es: `/servicios/${page.slug}/`,
       en: `/en/services/${page.altSlug}/`,

@@ -233,6 +233,8 @@ export interface UiStrings {
   breadcrumbsLabel: string;
   /** Fase 12 · el enlace del footer a la política (decisión D). */
   privacyLink: string;
+  /** Enlace del footer a los términos y condiciones. */
+  termsLink: string;
   /** Nombre accesible del botón fijo de WhatsApp en móvil. */
   stickyWhatsappLabel: string;
 }
@@ -335,5 +337,7 @@ export interface SiteContent {
   servicePages: ServicePage[];
   thanks: ThanksPage;
   privacy: PrivacyPage;
+  /** Términos y condiciones: misma forma que la política (secciones tituladas con párrafos). */
+  terms: PrivacyPage;
   notFound: NotFoundPage;
 }

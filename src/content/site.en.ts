@@ -300,6 +300,7 @@ export const siteEn: SiteContent = {
     breadcrumbHome: 'Home',
     breadcrumbsLabel: 'Location in the site',
     privacyLink: 'Privacy',
+    termsLink: 'Terms and conditions',
     stickyWhatsappLabel: 'Message Nexora on WhatsApp',
   },
 
@@ -508,7 +509,7 @@ export const siteEn: SiteContent = {
     metaDescription:
       'Nexora Software privacy policy: what data this site collects, what it is used for, and how to exercise your rights.',
     heading: 'Privacy policy',
-    updated: 'Last updated: August 17, 2026',
+    updated: 'Last updated: December 29, 2026',
     sections: [
       {
         heading: 'Who we are',
@@ -538,6 +539,20 @@ export const siteEn: SiteContent = {
         ],
       },
       {
+        heading: 'WhatsApp conversations',
+        body: [
+          'WhatsApp conversations may be handled by an automated assistant that uses artificial intelligence, supervised by our team. The assistant identifies itself as such and you can ask for a person at any time.',
+          'From those conversations we keep the WhatsApp number, the profile name, the messages and a summary of the request, only to reply and prepare the proposal. To generate replies, the text of the messages is processed by Anthropic, an artificial intelligence provider based in the United States, which receives it only for that purpose.',
+          'The text of the messages is deleted 180 days after the conversation is closed. When a conversation does not lead to a project, the contact details and the summary are deleted 12 months after the last message. To stop receiving messages, write BAJA in the chat.',
+        ],
+      },
+      {
+        heading: 'Project information',
+        body: [
+          'The information a client provides for a project (customer lists, files, databases) is handled on that client\'s behalf, only for the project, with restricted access and in confidence. When the project ends it is returned and the copies are deleted, as set out in the terms and conditions.',
+        ],
+      },
+      {
         heading: 'Your rights',
         body: [
           "You can request access, correction or deletion of the data you've sent us by writing to hola@nexoradevs.com. We respond within the timeframes set by Ecuador's Personal Data Protection Law.",
@@ -545,6 +560,92 @@ export const siteEn: SiteContent = {
       },
     ],
     contactLine: 'Questions about this policy? Write to hola@nexoradevs.com.',
+  },
+
+  // ── Terms and conditions: the commercial rules attached to every proposal ──────
+  terms: {
+    metaTitle: 'Terms and conditions | Nexora',
+    metaDescription:
+      'Nexora Software terms and conditions: proposal, payments, changes, warranty, cancellation, project ownership and handling of the information you provide.',
+    heading: 'Terms and conditions',
+    updated: 'Last updated: December 29, 2026',
+    sections: [
+      {
+        heading: 'Scope of these terms',
+        body: [
+          'These terms apply to the software development services provided by Nexora Software, a studio based in Guayaquil, Ecuador. They are attached to every proposal and, together with it, form the agreement with the client. Nexora\'s invoicing details appear in the proposal and in the electronic invoice.',
+        ],
+      },
+      {
+        heading: 'Proposal and agreement',
+        body: [
+          'Every project starts with a written proposal that sets out the scope, deliverables, stages, delivery date, amount and payment terms. Written acceptance of the proposal and payment of the deposit form the agreement.',
+          'A service contract is also signed depending on the size of the project, when the system handles personal data of the client\'s customers, or when there is a monthly payment.',
+        ],
+      },
+      {
+        heading: 'Amounts and payments',
+        body: [
+          'The amounts in the proposal include VAT and are backed by an electronic invoice. 50% is paid as a deposit to start and 50% before launch. The project starts and launches with the corresponding payment.',
+          'Hosting, domain, email, payment gateways and any other third-party service are quoted separately.',
+        ],
+      },
+      {
+        heading: 'Timeline and testing',
+        body: [
+          'The delivery date is stated in the proposal and includes a dedicated testing stage. The timeline runs from the moment the deposit and all required material are received. Each day of delay in providing material or approving a milestone moves the delivery date by one day.',
+        ],
+      },
+      {
+        heading: 'Changes',
+        body: [
+          'Development includes two rounds of changes within the approved scope. Anything outside that scope is quoted separately and carried out only with written approval.',
+        ],
+      },
+      {
+        heading: 'Warranty',
+        body: [
+          'For 30 days after launch, errors in what was delivered are fixed at no cost.',
+          'The warranty covers what was delivered under the proposal. It excludes new features, failures of third-party services (hosting, payment gateways, external providers), changes made by the client or by another person, and content supplied by the client.',
+        ],
+      },
+      {
+        heading: 'Deposit, cancellation and refunds',
+        body: [
+          'The deposit reserves the working time; once the project has started it is applied to the work done and is no longer refundable. If the client cancels, the client receives what was developed up to the last stage completed and paid.',
+          'If Nexora cannot deliver what was agreed, it refunds the amount of the work not done.',
+          'After 15 days without a reply from the client the project is paused. After 60 days without a reply it is considered ended and the deposit is applied to the work done.',
+        ],
+      },
+      {
+        heading: 'Project ownership',
+        body: [
+          'On final payment, the project code, the domain and the access credentials are placed in the client\'s name.',
+          'Nexora keeps the right to reuse generic components that are not specific to the client\'s project and to show the project in its portfolio, unless requested otherwise in writing.',
+        ],
+      },
+      {
+        heading: 'Information and data provided by the client',
+        body: [
+          'The information the client provides for the project (customer lists, files, databases, access credentials) remains the client\'s. Nexora uses it only for that project, receives it through an agreed electronic channel, stores it with restricted access and keeps it confidential.',
+          'That information is shared only with the providers the project requires, which are disclosed to the client. When the project ends it is returned to the client and the copies are deleted, except for what the law requires to be kept.',
+          'Personal data is handled under this site\'s privacy policy and Ecuador\'s Organic Law on Personal Data Protection.',
+        ],
+      },
+      {
+        heading: 'Maintenance',
+        body: [
+          'Adjustments during the first month are included in the warranty. After that, maintenance is a separate monthly agreement that states in writing what it includes, renews every month and can be ended with 15 days\' notice.',
+        ],
+      },
+      {
+        heading: 'Governing law',
+        body: [
+          'These terms are governed by the laws of the Republic of Ecuador. Differences are first resolved by direct agreement between the parties.',
+        ],
+      },
+    ],
+    contactLine: 'For questions about these terms, write to hola@nexoradevs.com.',
   },
 
   // ── Fase 12 · B1 · Custom 404 ─────────────────────────────────────────────────
